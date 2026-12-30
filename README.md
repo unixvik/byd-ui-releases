@@ -56,11 +56,14 @@ Free, in beta, made by one BYD owner.
 | Model | SealView |
 |---|---|
 | **Seal U DM-i** (also sold as Sealion 6) | ✅ Tested: every public beta runs in this car first. Right-hand drive is not tested |
-| **Sealion 7** | 🟡 Runs in an owner's car. Not every function has been tried |
-| **Song Plus EV 2025, Song Plus DM-i** | 🟡 Runs in an owner's car. Not every function has been tried |
-| Seal U EV, Seal, Seal 6 DM-i, Atto 2, Atto 3, Dolphin, Dolphin Surf, Han, Tang | ⚪ Not tested yet |
+| **Seal U EV** | ✅ Runs |
+| **Song Plus EV, Song Plus DM-i** | ✅ Runs |
+| **Atto 2, Atto 3** | ✅ Runs |
+| **Sealion 7 (China)** | ✅ Runs |
+| **Sealion 7 (global)** | 🟡 In testing, in one owner's car. Its head unit is a different one: some functions work, others do not yet |
+| Seal, Seal 6 DM-i, Dolphin, Dolphin Surf, Han, Tang | ⚪ Not tested yet |
 
-The model is only half of it: the software version of the head unit matters too. [The full list](https://sealview.app/compatibility/?from=github)
+Not every function has been tried on every model, and the software version of the head unit matters too. [The full list](https://sealview.app/compatibility/?from=github)
 
 ## Install
 
